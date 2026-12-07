@@ -1,0 +1,9 @@
+.DS_Store
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.dsn
+*.ses
+freerouting.jar
+mech8_unrouted.kicad_pcb
+__pycache__/

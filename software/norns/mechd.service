@@ -1,0 +1,12 @@
+[Unit]
+Description=mechd: the MECH8 v1.1 board on I2C, driven over OSC (UDP 9000)
+After=norns-matron.service
+
+[Service]
+User=we
+ExecStart=/usr/bin/python3 -I /home/we/mechd.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
