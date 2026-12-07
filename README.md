@@ -134,7 +134,7 @@ Optional enclosure:
 
 ## Licence
 
-- Hardware (`hardware/`): [CERN-OHL-S-2.0](hardware/LICENSE).
+- Hardware (`hardware/`): [CERN-OHL-S-2.0](hardware/LICENSE). Source location: https://github.com/becks/mech8
 - Software (`software/`): [GPL-3.0](software/LICENSE).
 
 Cardenza is a product of 203 Systems. MECH8 is an independent project and is not affiliated with
