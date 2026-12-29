@@ -11,6 +11,14 @@ plays objects through it.
 > lock solenoids and the software in this repository. The design has **not** been reviewed
 > by an electronics engineer. Build and use it at your own risk; read the safety notes below.
 
+## Examples
+
+MECH8 on Instagram:
+
+- [Euclidean rhythms with solenoids, a kalimba and Wingie2](https://www.instagram.com/p/Dhf2allgNog/)
+- [Mechanical kalimba](https://www.instagram.com/p/Dg4prTVgIUV/)
+- [The MECH8 board](https://www.instagram.com/p/Dgj7PM1AFYE/)
+
 ## Specifications
 
 | | |
